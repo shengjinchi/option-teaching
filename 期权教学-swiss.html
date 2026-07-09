@@ -47,22 +47,22 @@
   .kicker::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6}
   .tag{display:inline-block;font-family:var(--mono);font-size:16px;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border:1px solid currentColor;opacity:.85}
   .tag.accent{background:var(--accent);color:var(--accent-on);border-color:transparent;opacity:1}
-  .h-hero{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:13vw;line-height:.92;letter-spacing:-.04em}
-  .h-hero-zh{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:10vw;line-height:.96;letter-spacing:-.025em}
-  .h-xl{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:7.2vw;line-height:1;letter-spacing:-.03em}
-  .h-xl-zh{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:6vw;line-height:1.05;letter-spacing:-.025em}
-  .h-md{font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:3vw;line-height:1.18;letter-spacing:-.015em}
-  .h-sub{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:2.6vw;line-height:1.3;letter-spacing:-.01em;opacity:.7}
-  .lead{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:1.85vw;line-height:1.4;letter-spacing:-.005em;opacity:.86}
-  .body{font-size:max(26px,1.53vw);line-height:1.6;letter-spacing:0;opacity:.78}
-  .body-sm{font-size:max(23px,1.3vw);line-height:1.55;opacity:.7}
-  .meta{font-size:max(16px,.82vw);letter-spacing:.18em;text-transform:uppercase;opacity:.6}
-  .kpi-hero{font-family:var(--sans);font-weight:800;font-size:25vw;line-height:.82;letter-spacing:-.05em;font-feature-settings:"tnum","ss01"}
-  .kpi-big{font-family:var(--sans);font-weight:800;font-size:13vw;line-height:.85;letter-spacing:-.04em;font-feature-settings:"tnum"}
-  .kpi-mid{font-family:var(--sans);font-weight:700;font-size:7vw;line-height:.88;letter-spacing:-.03em;font-feature-settings:"tnum"}
+  .h-hero{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(13vw,22vh);line-height:.92;letter-spacing:-.04em}
+  .h-hero-zh{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(10vw,17vh);line-height:.96;letter-spacing:-.025em}
+  .h-xl{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(7.2vw,12vh);line-height:1;letter-spacing:-.03em}
+  .h-xl-zh{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(6vw,10vh);line-height:1.05;letter-spacing:-.025em}
+  .h-md{font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:min(3vw,5.5vh);line-height:1.18;letter-spacing:-.015em}
+  .h-sub{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:min(2.6vw,4.5vh);line-height:1.3;letter-spacing:-.01em;opacity:.7}
+  .lead{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:min(1.85vw,32px);line-height:1.4;letter-spacing:-.005em;opacity:.86}
+  .body{font-size:clamp(26px,1.53vw,34px);line-height:1.6;letter-spacing:0;opacity:.78}
+  .body-sm{font-size:clamp(23px,1.3vw,32px);line-height:1.55;opacity:.7}
+  .meta{font-size:clamp(16px,0.82vw,24px);letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+  .kpi-hero{font-family:var(--sans);font-weight:800;font-size:min(25vw,36vh);line-height:.82;letter-spacing:-.05em;font-feature-settings:"tnum","ss01"}
+  .kpi-big{font-family:var(--sans);font-weight:800;font-size:min(13vw,18vh);line-height:.85;letter-spacing:-.04em;font-feature-settings:"tnum"}
+  .kpi-mid{font-family:var(--sans);font-weight:700;font-size:min(7vw,10vh);line-height:.88;letter-spacing:-.03em;font-feature-settings:"tnum"}
   .stat-card{display:flex;flex-direction:column;gap:.6vh;align-items:flex-start;padding-top:1.6vh;border-top:2px solid currentColor}
-  .stat-card .stat-label{font-family:var(--mono);font-size:max(18px,.82vw);letter-spacing:.24em;text-transform:uppercase;opacity:.6}
-  .stat-card .stat-nb{font-family:var(--sans);font-weight:800;font-size:6.4vw;line-height:.88;letter-spacing:-.035em;font-feature-settings:"tnum";margin-top:.4vh}
+  .stat-card .stat-label{font-family:var(--mono);font-size:clamp(18px,0.82vw,26px);letter-spacing:.24em;text-transform:uppercase;opacity:.6}
+  .stat-card .stat-nb{font-family:var(--sans);font-weight:800;font-size:min(6.4vw,9vh);line-height:.88;letter-spacing:-.035em;font-feature-settings:"tnum";margin-top:.4vh}
   .accent-block{background:var(--accent);color:var(--accent-on);padding:2.4vh 2vw}
   .ink-block{background:var(--ink);color:var(--paper);padding:2.4vh 2vw}
   .grey-block{background:var(--grey-1);padding:2.4vh 2vw}
@@ -72,9 +72,9 @@
   .pipeline[data-cols="3"]{grid-template-columns:repeat(3,1fr)}
   .pipeline[data-cols="4"]{grid-template-columns:repeat(4,1fr)}
   .step{display:flex;flex-direction:column;gap:.6vh;padding-top:1.2vh;border-top:2px solid currentColor}
-  .step-nb{font-family:var(--mono);font-weight:500;font-size:max(18px,1.18vw);opacity:.5;letter-spacing:.04em}
-  .step-title{font-family:var(--sans),var(--sans-zh);font-weight:700;font-size:1.7vw;letter-spacing:-.01em;line-height:1.2}
-  .step-desc{font-size:max(23px,1.3vw);line-height:1.45;opacity:.7}
+  .step-nb{font-family:var(--mono);font-weight:500;font-size:clamp(18px,1.18vw,26px);opacity:.5;letter-spacing:.04em}
+  .step-title{font-family:var(--sans),var(--sans-zh);font-weight:700;font-size:min(1.7vw,28px);letter-spacing:-.01em;line-height:1.2}
+  .step-desc{font-size:clamp(23px,1.3vw,32px);line-height:1.45;opacity:.7}
   .frame{flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden}
   .grid-12{display:grid;grid-template-columns:repeat(12,1fr);gap:2vh 1.2vw;align-items:start}
   .span-2{grid-column:span 2}.span-3{grid-column:span 3}.span-4{grid-column:span 4}.span-5{grid-column:span 5}.span-6{grid-column:span 6}
@@ -88,7 +88,7 @@
   .col{display:flex;flex-direction:column;gap:2vh}
   .row{display:flex;align-items:center;gap:2vw}
   .fill{flex:1}.center{align-items:center;justify-content:center;text-align:center}.right{text-align:right;justify-self:end}
-  .callout{padding:2vh 2vw;border-left:3px solid var(--accent);font-family:var(--sans),var(--sans-zh);font-size:max(18px,1.18vw);line-height:1.55;opacity:.9}
+  .callout{padding:2vh 2vw;border-left:3px solid var(--accent);font-family:var(--sans),var(--sans-zh);font-size:clamp(18px,1.18vw,26px);line-height:1.55;opacity:.9}
   .frame-img{overflow:hidden;position:relative;background:var(--paper);box-sizing:border-box;width:100%}
   .frame-img>img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block}
   .frame-img.r-16x9{aspect-ratio:16/9;max-height:64vh}
@@ -97,19 +97,19 @@
   .frame-img.r-4x3{aspect-ratio:4/3;max-height:56vh}
   .frame-img.h-22{height:22vh}.frame-img.h-26{height:26vh}
   .frame-img.swiss-lined{border-top:2px solid var(--accent)}
-  .img-cap{display:block;margin-top:.8vh;font-family:var(--mono);font-size:max(18px,.82vw);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+  .img-cap{display:block;margin-top:.8vh;font-family:var(--mono);font-size:clamp(18px,0.82vw,26px);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
   figure.frame-img,figure.tile{margin:0;display:flex;flex-direction:column;min-width:0}
   .swiss-img-split{display:grid;grid-template-columns:5fr 7fr;gap:3vw;align-items:start;flex:1;min-height:0}
   .swiss-img-split.reverse{grid-template-columns:7fr 5fr}
   .swiss-img-copy{display:flex;flex-direction:column;gap:var(--sp-6);min-width:0}
   .swiss-img-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);align-items:start;margin-top:var(--sp-7)}
-  .swiss-img-caption{display:flex;justify-content:space-between;gap:var(--sp-5);margin-top:var(--sp-4);font-family:var(--mono);font-size:max(18px,.74vw);letter-spacing:.16em;text-transform:uppercase;color:var(--text-helper);border-top:1px solid var(--border-subtle);padding-top:var(--sp-4)}
+  .swiss-img-caption{display:flex;justify-content:space-between;gap:var(--sp-5);margin-top:var(--sp-4);font-family:var(--mono);font-size:clamp(18px,0.74vw,26px);letter-spacing:.16em;text-transform:uppercase;color:var(--text-helper);border-top:1px solid var(--border-subtle);padding-top:var(--sp-4)}
   .bar-chart{display:flex;flex-direction:column;gap:1.4vh}
   .bar-row{display:grid;grid-template-columns:8em 1fr 4em;gap:1.4vw;align-items:center}
-  .bar-row .bar-label{font-family:var(--mono);font-size:max(18px,.84vw);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+  .bar-row .bar-label{font-family:var(--mono);font-size:clamp(18px,0.84vw,26px);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
   .bar-row .bar-track{height:14px;background:rgba(127,127,127,.18);position:relative}
   .bar-row .bar-fill{height:100%;background:var(--accent);position:absolute;left:0;top:0}
-  .bar-row .bar-value{font-family:var(--sans);font-weight:700;font-size:max(20px,1.24vw);text-align:right;font-feature-settings:"tnum"}
+  .bar-row .bar-value{font-family:var(--sans);font-weight:700;font-size:clamp(20px,1.24vw,28px);text-align:right;font-feature-settings:"tnum"}
   #nav{position:fixed;left:50%;bottom:2vh;transform:translateX(-50%);z-index:30;display:flex;gap:10px;padding:0;background:transparent;border:0}
   #nav .dot{width:6px;height:6px;background:rgba(0,0,0,.28);cursor:pointer;transition:all .25s ease;border:0;padding:0;border-radius:0}
   #nav .dot:hover{background:rgba(0,0,0,.55)}
@@ -144,24 +144,24 @@
   .slide.grey .canvas-card{background:var(--grey-1);color:var(--ink)}
   canvas.ascii-bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;mix-blend-mode:screen;opacity:.92}
   .canvas-card>*:not(.ascii-bg){position:relative;z-index:1}
-  .num-mega{font-family:var(--sans);font-weight:200;font-size:10.5vw;line-height:1;letter-spacing:-.04em;font-feature-settings:"tnum"}
-  .kpi-thin{font-family:var(--sans);font-weight:200;font-size:16vw;line-height:.92;letter-spacing:-.045em;font-feature-settings:"tnum"}
+  .num-mega{font-family:var(--sans);font-weight:200;font-size:min(10.5vw,16vh);line-height:1;letter-spacing:-.04em;font-feature-settings:"tnum"}
+  .kpi-thin{font-family:var(--sans);font-weight:200;font-size:min(16vw,24vh);line-height:.92;letter-spacing:-.045em;font-feature-settings:"tnum"}
   .kpi-thin .unit{font-size:.3em;font-weight:300;opacity:.55;margin-left:.15em;vertical-align:.6em}
   .kpi-thin.accent{color:var(--accent)}
   .kpi-row-4{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:2.4vh;border-top:1px solid var(--grey-2)}
   .kpi-row-4>.kpi-cell{padding:1.6vh 1.6vw 0;border-left:1px solid var(--grey-2)}
   .kpi-row-4>.kpi-cell:first-child{padding-left:0;border-left:none}
-  .kpi-cell .lbl{font-family:var(--mono);font-size:max(18px,.78vw);letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-bottom:1.2vh}
-  .kpi-cell .nb{font-family:var(--sans);font-weight:250;font-size:3.2vw;line-height:1;letter-spacing:-.025em;font-feature-settings:"tnum"}
+  .kpi-cell .lbl{font-family:var(--mono);font-size:clamp(18px,0.78vw,26px);letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-bottom:1.2vh}
+  .kpi-cell .nb{font-family:var(--sans);font-weight:250;font-size:min(3.2vw,5vh);line-height:1;letter-spacing:-.025em;font-feature-settings:"tnum"}
   .timeline-v{--tl-axis-w:24px;--tl-dot:8px;position:relative;margin-top:var(--sp-7)}
   .timeline-v::before{content:"";position:absolute;left:calc(var(--tl-axis-w)/2);transform:translateX(-50%);top:var(--sp-5);bottom:var(--sp-5);width:1px;background:repeating-linear-gradient(to bottom,currentColor 0 4px,transparent 4px 8px);opacity:.35;pointer-events:none;z-index:0}
   .tl-node{position:relative;display:grid;grid-template-columns:var(--tl-axis-w) minmax(0,7em) minmax(0,7.6em) 1fr;gap:0 var(--sp-5);align-items:center;padding:var(--sp-7) 0}
   .tl-node .dot{width:var(--tl-dot);height:var(--tl-dot);border-radius:50%;background:currentColor;justify-self:center;z-index:1}
   .tl-node.accent .dot{background:var(--accent)}
-  .tl-node .yr{font-family:var(--mono);font-weight:500;font-size:max(18px,1.18vw);letter-spacing:.04em}
+  .tl-node .yr{font-family:var(--mono);font-weight:500;font-size:clamp(18px,1.18vw,26px);letter-spacing:.04em}
   .tl-node .multi{font-family:var(--sans);font-weight:200;font-size:clamp(36px,3.3vw,62px);line-height:.95;letter-spacing:-.025em;white-space:nowrap;overflow:hidden;min-width:0}
   .tl-node .multi .unit{font-size:.36em;font-weight:300;opacity:.6;margin-left:.2em;vertical-align:.42em;letter-spacing:0}
-  .tl-node .desc{font-family:var(--sans),var(--sans-zh);font-size:max(16px,.94vw);line-height:1.55;opacity:.78;min-width:0}
+  .tl-node .desc{font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.94vw,24px);line-height:1.55;opacity:.78;min-width:0}
   .timeline-h{--tl-axis-w:8px;--tl-dot:8px;position:relative;flex:1;display:flex;align-items:center}
   .timeline-h::before{content:"";position:absolute;top:50%;left:5%;right:5%;height:1px;transform:translateY(-50%);background:repeating-linear-gradient(to right,currentColor 0 4px,transparent 4px 8px);opacity:.35;pointer-events:none;z-index:0}
   .timeline-h .tl-row{position:relative;width:100%;display:grid;grid-template-columns:repeat(5,1fr);align-items:center}
@@ -171,33 +171,33 @@
   .timeline-h .th-node .label{position:absolute;left:50%;transform:translateX(-50%);width:13vw;text-align:center;display:flex;flex-direction:column;gap:.4vh}
   .timeline-h .th-node.up .label{bottom:calc(50% + 22px)}
   .timeline-h .th-node.down .label{top:calc(50% + 22px)}
-  .timeline-h .th-node .yr{font-family:var(--mono);font-size:max(18px,.78vw);letter-spacing:.05em;color:var(--text-helper);font-weight:500}
-  .timeline-h .th-node .name{font-family:var(--sans);font-size:max(20px,1.24vw);font-weight:400;color:var(--text-primary);line-height:1.2;letter-spacing:-.005em}
+  .timeline-h .th-node .yr{font-family:var(--mono);font-size:clamp(18px,0.78vw,26px);letter-spacing:.05em;color:var(--text-helper);font-weight:500}
+  .timeline-h .th-node .name{font-family:var(--sans);font-size:clamp(20px,1.24vw,28px);font-weight:400;color:var(--text-primary);line-height:1.2;letter-spacing:-.005em}
   .geo-icon{width:5vw;height:5vw;display:block;margin-bottom:2.2vh;color:var(--ink);flex-shrink:0}
   .sub-grid-3-2{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:1.4vh 1.4vw;flex:1;align-content:stretch;margin-top:3vh}
   .sub-card{background:var(--grey-1);padding:2.4vh 1.6vw 2vh;display:flex;flex-direction:column;position:relative;border-radius:0;min-height:0}
   .slide.dark .sub-card{background:rgba(255,255,255,.06)}
   .sub-card.accent{background:var(--accent);color:var(--accent-on)}
-  .sub-card .nb-corner{position:absolute;top:1.6vh;right:1.4vw;font-family:var(--mono);font-size:max(18px,.8vw);letter-spacing:.16em;opacity:.55}
-  .sub-card .ttl{font-size:max(24px,2.12vw);line-height:1.2;letter-spacing:-.015em;margin-bottom:1vh}
-  .sub-card .desc{font-size:max(23px,1.3vw);line-height:1.55;opacity:.78;margin-top:auto}
+  .sub-card .nb-corner{position:absolute;top:1.6vh;right:1.4vw;font-family:var(--mono);font-size:clamp(18px,0.8vw,26px);letter-spacing:.16em;opacity:.55}
+  .sub-card .ttl{font-size:clamp(24px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em;margin-bottom:1vh}
+  .sub-card .desc{font-size:clamp(23px,1.3vw,32px);line-height:1.55;opacity:.78;margin-top:auto}
   .stack-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6vw;flex:1;margin-top:6vh;align-items:stretch}
   .stack-block{display:flex;flex-direction:column;padding:3.2vh 1.8vw 2.4vh;position:relative;min-height:0}
   .stack-block.b-accent{background:var(--accent);color:var(--accent-on)}
   .stack-block.b-grey{background:var(--grey-1);color:var(--ink)}
   .stack-block.b-ink{background:var(--ink);color:var(--paper)}
-  .stack-block .layer-nb{font-family:var(--mono);font-size:max(18px,.84vw);letter-spacing:.18em;opacity:.65;margin-bottom:auto}
-  .stack-block .layer-ttl{font-size:max(24px,2.71vw);line-height:1.1;margin-top:1vh;letter-spacing:-.02em}
-  .stack-block .layer-desc{font-size:max(23px,1.3vw);line-height:1.55;opacity:.88;margin-top:1.4vh}
+  .stack-block .layer-nb{font-family:var(--mono);font-size:clamp(18px,0.84vw,26px);letter-spacing:.18em;opacity:.65;margin-bottom:auto}
+  .stack-block .layer-ttl{font-size:clamp(24px,2.71vw,56px);line-height:1.1;margin-top:1vh;letter-spacing:-.02em}
+  .stack-block .layer-desc{font-size:clamp(23px,1.3vw,32px);line-height:1.55;opacity:.88;margin-top:1.4vh}
   .bar-towers{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2vw;flex:1;align-items:end;margin-top:auto}
   .bar-tower{display:flex;flex-direction:column;justify-content:flex-end;min-height:0;height:100%}
   .bar-tower .cap{background:var(--grey-1);height:5.6vh;display:flex;align-items:center;justify-content:center;margin-bottom:.4vh}
   .bar-tower .body-block{flex:0 1 auto;padding:2vh 1.2vw 2vh;display:flex;flex-direction:column;justify-content:flex-end;min-height:18vh;background:var(--paper);color:var(--ink);border:1px solid var(--grey-2)}
   .bar-tower .body-block.b-accent{background:var(--accent);color:var(--accent-on);border-color:var(--accent)}
   .bar-tower .body-block.h-1{min-height:22vh}.bar-tower .body-block.h-2{min-height:30vh}.bar-tower .body-block.h-3{min-height:38vh}.bar-tower .body-block.h-4{min-height:46vh}
-  .bar-tower .lbl{font-family:var(--mono);font-size:max(18px,.82vw);letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin-bottom:1vh}
-  .bar-tower .nb{font-family:var(--sans);font-weight:250;font-size:max(24px,3.3vw);line-height:1;letter-spacing:-.03em;font-feature-settings:"tnum"}
-  .bar-tower .sub{font-family:var(--sans),var(--sans-zh);font-size:max(16px,.92vw);opacity:.75;margin-top:1.2vh;line-height:1.5}
+  .bar-tower .lbl{font-family:var(--mono);font-size:clamp(18px,0.82vw,26px);letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin-bottom:1vh}
+  .bar-tower .nb{font-family:var(--sans);font-weight:250;font-size:clamp(24px,3.3vw,68px);line-height:1;letter-spacing:-.03em;font-feature-settings:"tnum"}
+  .bar-tower .sub{font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.92vw,24px);opacity:.75;margin-top:1.2vh;line-height:1.5}
 
   .t-cat{font-family:var(--mono);font-size:16px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--text-helper);line-height:1.3}
   .t-cat.accent{color:var(--accent)}
@@ -216,20 +216,20 @@
   .ring-mat{--d:18px;background-image:radial-gradient(circle at 50% 50%,transparent 2px,currentColor 2px,currentColor 2.6px,transparent 2.7px);background-size:var(--d) var(--d);opacity:.55}
 
   .h-bar-chart{display:grid;grid-template-columns:11em minmax(0,1fr) 8em;gap:1.6vh 1.6vw;align-items:center;margin-top:2.4vh;font-feature-settings:"tnum"}
-  .h-bar-chart .row-lbl{font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(18px,1.18vw);letter-spacing:-.005em;text-align:left}
+  .h-bar-chart .row-lbl{font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(18px,1.18vw,26px);letter-spacing:-.005em;text-align:left}
   .h-bar-chart .row-track{height:3.2vh;background:var(--grey-1);position:relative;overflow:hidden}
   .h-bar-chart .row-fill{height:100%;background:var(--ink);transition:width 1s cubic-bezier(.5,0,.2,1)}
   .h-bar-chart .row-fill.accent{background:var(--accent)}
-  .h-bar-chart .row-val{font-family:var(--sans);font-weight:250;font-size:max(20px,1.77vw);letter-spacing:-.02em;line-height:1}
+  .h-bar-chart .row-val{font-family:var(--sans);font-weight:250;font-size:clamp(20px,1.77vw,36px);letter-spacing:-.02em;line-height:1}
 
   .duo-compare{display:grid;grid-template-columns:1fr 1px 1fr;gap:0 3.4vw;flex:1;align-items:stretch;margin-top:8vh}
   .duo-compare .vrule{background:var(--grey-2);width:1px;align-self:stretch}
   .duo-compare .col{display:flex;flex-direction:column;gap:1.6vh;padding:0 .4vw}
-  .duo-compare .col-tag{font-family:var(--mono);font-size:max(18px,.78vw);letter-spacing:.16em;text-transform:uppercase;color:var(--grey-3);display:flex;align-items:center;gap:.6vw}
-  .duo-compare .col-ttl{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:4.2vw;line-height:1;letter-spacing:-.03em}
-  .duo-compare .col-desc{font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.23vw);line-height:1.55;opacity:.78;max-width:30vw}
+  .duo-compare .col-tag{font-family:var(--mono);font-size:clamp(18px,0.78vw,26px);letter-spacing:.16em;text-transform:uppercase;color:var(--grey-3);display:flex;align-items:center;gap:.6vw}
+  .duo-compare .col-ttl{font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(4.2vw,6.5vh);line-height:1;letter-spacing:-.03em}
+  .duo-compare .col-desc{font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.23vw,28px);line-height:1.55;opacity:.78;max-width:30vw}
   .duo-compare .col-list{list-style:none;display:flex;flex-direction:column;gap:1vh;margin-top:auto;padding-top:2vh;border-top:1px solid var(--grey-2)}
-  .duo-compare .col-list li{font-family:var(--sans),var(--sans-zh);font-size:max(16px,.94vw);line-height:1.5;padding-left:1.4em;position:relative}
+  .duo-compare .col-list li{font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.94vw,24px);line-height:1.5;padding-left:1.4em;position:relative}
   .duo-compare .col-list li::before{content:"";position:absolute;left:0;top:.6em;width:.5em;height:1px;background:currentColor;opacity:.55}
 
   .split-half{display:grid;grid-template-columns:1fr 1fr;gap:0;flex:1;align-items:stretch}
@@ -257,7 +257,7 @@
   .stacked-ledger{display:flex;flex-direction:column;flex:1;margin-top:4vh}
   .ledger-row{display:grid;grid-template-columns:1fr auto auto;gap:2.4vw;align-items:center;padding:2.4vh 0;border-bottom:1px solid var(--border-subtle)}
   .ledger-num{font-family:var(--sans);font-weight:200;font-size:min(6.6vw,11.5vh);line-height:.92;letter-spacing:-.035em;font-feature-settings:"tnum"}
-  .ledger-label{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(22px,1.77vw);line-height:1.3}
+  .ledger-label{font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:clamp(22px,1.77vw,36px);line-height:1.3}
   .ledger-icon{opacity:.5}
 
   /* Manifesto + banner */
@@ -267,7 +267,7 @@
   /* Three forces */
   .three-forces{display:grid;grid-template-columns:5fr 7fr;gap:3vw;flex:1;align-content:start;margin-top:3vh}
   .force-card{background:var(--grey-1);padding:2.4vh 2vw;display:flex;flex-direction:column;gap:1.2vh;position:relative}
-  .force-num{font-family:var(--sans);font-weight:200;font-size:5.6vw;line-height:.88;letter-spacing:-.035em;color:var(--accent);font-feature-settings:"tnum"}
+  .force-num{font-family:var(--sans);font-weight:200;font-size:min(5.6vw,8.5vh);line-height:.88;letter-spacing:-.035em;color:var(--accent);font-feature-settings:"tnum"}
 
   /* Responsive */
   @media(max-width:900px){
@@ -353,24 +353,24 @@
         <div style="display:flex;align-items:flex-start;gap:1.6vw;padding:2vh 2vw;background:var(--grey-1)">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(3.8vw,6.4vh);line-height:1;color:var(--accent);flex-shrink:0">01</div>
           <div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.53vw);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">刚为新车买了保险，可否也为股票买保险？</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.53vw,32px);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">刚为新车买了保险，可否也为股票买保险？</div>
           </div>
         </div>
         <div style="display:flex;align-items:flex-start;gap:1.6vw;padding:2vh 2vw;background:var(--grey-1)">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(3.8vw,6.4vh);line-height:1;color:var(--accent);flex-shrink:0">02</div>
           <div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.53vw);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">股票价格停滞不前，怎样才可以提高我的收益？</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.53vw,32px);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">股票价格停滞不前，怎样才可以提高我的收益？</div>
           </div>
         </div>
         <div style="display:flex;align-items:flex-start;gap:1.6vw;padding:2vh 2vw;background:var(--grey-1)">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(3.8vw,6.4vh);line-height:1;color:var(--accent);flex-shrink:0">03</div>
           <div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.53vw);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">购买一手股票比较昂贵，是否有其他方法可减低初步的投资成本？</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.53vw,32px);line-height:1.4;color:var(--text-primary);margin-bottom:.6vh">购买一手股票比较昂贵，是否有其他方法可减低初步的投资成本？</div>
           </div>
         </div>
       </div>
       <div style="padding:2.2vh 2.4vw;background:var(--accent);color:var(--accent-on);text-align:center">
-        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(24px,2.12vw);letter-spacing:.02em">答案其实很简单，就是<span style="font-weight:600">期权</span>！</span>
+        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(24px,2.12vw,44px);letter-spacing:.02em">答案其实很简单，就是<span style="font-weight:600">期权</span>！</span>
       </div>
     </div>
   </div>
@@ -428,15 +428,15 @@
       <div data-anim="up" style="display:flex;flex-direction:column;gap:1.6vh">
         <div style="padding:2.4vh 2.4vw;background:var(--grey-1);display:flex;align-items:flex-start;gap:1.6vw">
           <div style="font-family:var(--mono);font-weight:600;font-size:20px;color:var(--accent);letter-spacing:.14em;flex-shrink:0;padding-top:.3vh">01</div>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);line-height:1.6;color:var(--text-primary)">假设有一家店打算于<span style="color:var(--accent);font-weight:600">下个月</span>发售新手表，暂时没有人知道<span style="color:var(--accent);font-weight:600">售价</span>。</p>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);line-height:1.6;color:var(--text-primary)">假设有一家店打算于<span style="color:var(--accent);font-weight:600">下个月</span>发售新手表，暂时没有人知道<span style="color:var(--accent);font-weight:600">售价</span>。</p>
         </div>
         <div style="padding:2.4vh 2.4vw;background:var(--grey-1);display:flex;align-items:flex-start;gap:1.6vw">
           <div style="font-family:var(--mono);font-weight:600;font-size:20px;color:var(--accent);letter-spacing:.14em;flex-shrink:0;padding-top:.3vh">02</div>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);line-height:1.6;color:var(--text-primary)">这家店现在出售一种<span style="color:var(--accent);font-weight:600">换购券</span>，持有人可在发售当天以<span style="color:var(--accent);font-weight:600">1000元</span>购买新手表。每张售价<span style="color:var(--accent);font-weight:600">50元</span>。</p>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);line-height:1.6;color:var(--text-primary)">这家店现在出售一种<span style="color:var(--accent);font-weight:600">换购券</span>，持有人可在发售当天以<span style="color:var(--accent);font-weight:600">1000元</span>购买新手表。每张售价<span style="color:var(--accent);font-weight:600">50元</span>。</p>
         </div>
         <div style="padding:2.4vh 2.4vw;background:var(--grey-1);display:flex;align-items:flex-start;gap:1.6vw">
           <div style="font-family:var(--mono);font-weight:600;font-size:20px;color:var(--accent);letter-spacing:.14em;flex-shrink:0;padding-top:.3vh">03</div>
-          <p style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);line-height:1.6;color:var(--text-primary)">您很想买这只新手表，于是<span style="color:var(--accent);font-weight:600">购入了一张换购券</span>。</p>
+          <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);line-height:1.6;color:var(--text-primary)">您很想买这只新手表，于是<span style="color:var(--accent);font-weight:600">购入了一张换购券</span>。</p>
         </div>
       </div>
     </div>
@@ -459,20 +459,20 @@
         <div class="col" data-anim="left">
           <div class="col-tag"><span style="font-weight:600;color:var(--accent);border:1px solid var(--accent);padding:.2em .6em;font-size:.92em">A</span> 情况一</div>
           <div class="col-ttl" style="font-size:min(3.5vw,6.0vh)">✅ 行使</div>
-          <div class="col-desc" style="font-size:max(21px,1.36vw)">店铺以 <span style="color:var(--accent);font-weight:600">1500元</span> 出售新手表</div>
+          <div class="col-desc" style="font-size:clamp(21px,1.36vw,28px)">店铺以 <span style="color:var(--accent);font-weight:600">1500元</span> 出售新手表</div>
           <ul class="col-list">
-            <li style="font-size:max(21px,1.24vw)">使用换购券以 1000 元购入</li>
-            <li style="font-size:max(21px,1.24vw)">节省 <span style="color:var(--accent);font-weight:600">500 元</span></li>
+            <li style="font-size:clamp(21px,1.24vw,28px)">使用换购券以 1000 元购入</li>
+            <li style="font-size:clamp(21px,1.24vw,28px)">节省 <span style="color:var(--accent);font-weight:600">500 元</span></li>
           </ul>
         </div>
         <div class="vrule"></div>
         <div class="col" data-anim="right">
           <div class="col-tag"><span style="font-weight:600;border:1px solid var(--ink);padding:.2em .6em;font-size:.92em">B</span> 情况二</div>
           <div class="col-ttl" style="font-size:min(3.5vw,6.0vh);opacity:.7">❌ 不使用</div>
-          <div class="col-desc" style="font-size:max(21px,1.36vw)">店铺以 <span style="font-weight:600">900元</span>（低于1000元）出售新手表</div>
+          <div class="col-desc" style="font-size:clamp(21px,1.36vw,28px)">店铺以 <span style="font-weight:600">900元</span>（低于1000元）出售新手表</div>
           <ul class="col-list">
-            <li style="font-size:max(21px,1.24vw)">不会使用换购券</li>
-            <li style="font-size:max(21px,1.24vw)">直接购买更加便宜</li>
+            <li style="font-size:clamp(21px,1.24vw,28px)">不会使用换购券</li>
+            <li style="font-size:clamp(21px,1.24vw,28px)">直接购买更加便宜</li>
           </ul>
         </div>
       </div>
@@ -547,11 +547,11 @@
           </div>
           <p class="t-body" style="max-width:56ch">指<span style="color:var(--accent);font-weight:600">预先协定</span>以买入或卖出相关资产（股票）的<span style="color:var(--accent);font-weight:600">价格</span>。</p>
           <div style="display:flex;align-items:center;gap:1.4vw;padding:1.8vh 2vw;background:var(--grey-1);margin-top:1.4vh">
-            <span style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);font-weight:500">预先协定价格</span>
+            <span style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);font-weight:500">预先协定价格</span>
             <span style="color:var(--accent)">→</span>
-            <span style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);font-weight:500">决定买入/卖出</span>
+            <span style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);font-weight:500">决定买入/卖出</span>
             <span style="color:var(--accent)">→</span>
-            <span style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);font-weight:600;color:var(--accent)">相关资产（股票）</span>
+            <span style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);font-weight:600;color:var(--accent)">相关资产（股票）</span>
           </div>
         </div>
         <div style="padding-bottom:1.6vh;border-bottom:1px solid var(--accent)">
@@ -739,7 +739,7 @@
       </div>
       <div style="display:flex;align-items:center;gap:1.4vw;padding:1.8vh 2vw;background:var(--grey-1);margin-top:auto">
         <span style="font-family:var(--mono);font-size:20px;font-weight:600;color:var(--text-helper)">结论</span>
-        <span style="font-family:var(--sans),var(--sans-zh);font-size:max(22px,1.53vw);color:var(--text-primary)">放弃行使，最大损失仅为已支付的<span style="color:var(--accent);font-weight:600">权利金（5万）</span></span>
+        <span style="font-family:var(--sans),var(--sans-zh);font-size:clamp(22px,1.53vw,32px);color:var(--text-primary)">放弃行使，最大损失仅为已支付的<span style="color:var(--accent);font-weight:600">权利金（5万）</span></span>
       </div>
     </div>
   </div>
@@ -789,7 +789,7 @@
           </div>
         </div>
       </div>
-      <div style="padding:1.6vh 2vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.18vw);color:var(--text-secondary)">
+      <div style="padding:1.6vh 2vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.18vw,28px);color:var(--text-secondary)">
         用<span style="color:var(--accent);font-weight:600">5万</span>撬动<span style="color:var(--accent);font-weight:600">100万</span>名义本金，涨幅相同下，期权回报率（<span style="color:var(--accent);font-weight:700">900%</span>）远超直接持股（50%）——这就是<span style="color:var(--accent);font-weight:600">杠杆效应</span>
       </div>
     </div>
@@ -838,7 +838,7 @@
           </div>
         </div>
       </div>
-      <div style="padding:1.6vh 2vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.18vw);color:var(--text-secondary)">
+      <div style="padding:1.6vh 2vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.18vw,28px);color:var(--text-secondary)">
         期权<span style="color:var(--accent);font-weight:600">最大亏损仅限于权利金（5万）</span>，而持股可能亏损50万。期权<span style="color:var(--accent);font-weight:600">风险可控</span>，是天然的风险管理工具
       </div>
     </div>
@@ -863,19 +863,19 @@
       <div class="why-now-grid" style="margin-top:1vh">
         <div class="why-col">
           <div class="t-cat accent">方案 1</div>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(24px,2.12vw);line-height:1.2;letter-spacing:-.015em">配置时间更长的期权</h3>
+          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(24px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em">配置时间更长的期权</h3>
           <p class="t-body-sm">到期时间越长，股价朝有利方向变动的<span style="color:var(--accent);font-weight:600">概率越大</span>。例如选<span style="color:var(--accent);font-weight:600">3个月</span>合约而非1个月。</p>
           <div class="why-num" style="font-size:min(7.1vw,11.5vh)">3×</div>
         </div>
         <div class="why-col">
           <div class="t-cat accent">方案 2</div>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(24px,2.12vw);line-height:1.2;letter-spacing:-.015em">分散投资</h3>
+          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(24px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em">分散投资</h3>
           <p class="t-body-sm">不要将所有资金集中在<span style="color:var(--accent);font-weight:600">单只股票</span>或单个到期月份。用多笔小额<span style="color:var(--accent);font-weight:600">代替一笔大额</span>。</p>
           <div class="why-num" style="font-size:min(7.1vw,11.5vh)">N</div>
         </div>
         <div class="why-col">
           <div class="t-cat accent">核心理念</div>
-          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(24px,2.12vw);line-height:1.2;letter-spacing:-.015em;color:var(--accent)">有限亏损 · 无限可能</h3>
+          <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(24px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em;color:var(--accent)">有限亏损 · 无限可能</h3>
           <p class="t-body-sm">期权=内置<span style="color:var(--accent);font-weight:600">止损机制</span>。亏损锁定在权利金，上涨空间不受限。</p>
           <div class="why-num" style="color:var(--accent)">∞</div>
         </div>
@@ -934,7 +934,7 @@
           </svg>
         </div>
       </div>
-      <div style="padding:1.4vh 2vw;background:var(--grey-1);font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.18vw);color:var(--text-secondary);text-align:center">
+      <div style="padding:1.4vh 2vw;background:var(--grey-1);font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.18vw,28px);color:var(--text-secondary);text-align:center">
         期限<span style="color:var(--accent);font-weight:600">3倍</span>，权利金并不会等比增加，性价比更高
       </div>
     </div>
@@ -957,21 +957,21 @@
       <div data-anim="up" style="display:flex;gap:1.8vw">
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1;color:var(--accent)">①</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">上涨 30%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">上涨 30%</div>
           <div class="t-body-sm">股价 10→13元</div>
           <div class="t-body-sm" style="color:var(--text-helper)">结算收益30万−权利金5万</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;color:var(--accent);margin-top:auto">+25 万</div>
         </div>
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1">②</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">微涨 5%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">微涨 5%</div>
           <div class="t-body-sm">股价 10→10.5元</div>
           <div class="t-body-sm" style="color:var(--text-helper)">结算收益5万−权利金5万</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;margin-top:auto">0</div>
         </div>
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1">③</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">大跌 50%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">大跌 50%</div>
           <div class="t-body-sm">股价 10→5元</div>
           <div class="t-body-sm" style="color:var(--text-helper)">不行使，损失全部权利金</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;margin-top:auto">−5 万</div>
@@ -1003,19 +1003,19 @@
       <div data-anim="up" style="display:flex;gap:1.8vw">
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1;color:var(--accent)">①</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">上涨 30%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">上涨 30%</div>
           <div class="t-body-sm">10万股×(13−10)</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;color:var(--accent);margin-top:auto">+30 万</div>
         </div>
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1">②</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">微涨 5%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">微涨 5%</div>
           <div class="t-body-sm">10万股×(10.5−10)</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;margin-top:auto">+5 万</div>
         </div>
         <div style="flex:1;padding:2.4vh 2vw;background:var(--grey-1);display:flex;flex-direction:column;gap:1.2vh">
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:1">③</div>
-          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(22px,1.65vw)">大跌 50%</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(22px,1.65vw,34px)">大跌 50%</div>
           <div class="t-body-sm">10万股×(5−10)</div>
           <div style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh);line-height:.9;margin-top:auto">−50 万</div>
         </div>
@@ -1026,7 +1026,7 @@
         <span style="font-family:var(--sans);font-weight:200;font-size:min(4.7vw,8.0vh);line-height:.9">−15 万</span>
         <span style="font-family:var(--mono);font-size:20px;color:var(--text-helper);margin-left:auto">回报率 −5%</span>
       </div>
-      <div style="padding:1.6vh 2vw;background:var(--accent);color:var(--accent-on);font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.18vw)">
+      <div style="padding:1.6vh 2vw;background:var(--accent);color:var(--accent-on);font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.18vw,28px)">
         直接持股无法<span style="font-weight:600">限制亏损</span>：一只股票大跌50%就亏损50万，吞噬了其余两只的盈利，整体反而<span style="font-weight:600">亏损15万</span>
       </div>
     </div>
@@ -1072,7 +1072,7 @@
           </div>
         </div>
       </div>
-      <div style="padding:2vh 2.4vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.3vw);color:var(--text-primary)">
+      <div style="padding:2vh 2.4vw;background:var(--grey-1);margin-top:auto;font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.3vw,28px);color:var(--text-primary)">
         ⚔️ 期权，就是一把<span style="color:var(--accent);font-weight:700">强制你及时止损</span>的利剑 — 到期不行使=自动止损，亏损锁定在权利金 → <span style="color:var(--accent);font-weight:600">有限亏损，无限可能</span>
       </div>
     </div>
@@ -1118,12 +1118,12 @@
         <div class="tl-node accent" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2012.12</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">中证协《证券公司柜台交易业务规范》（中证协发〔2012〕244号）</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">中证协《证券公司柜台交易业务规范》（中证协发〔2012〕244号）</div>
         </div>
         <div class="tl-node accent" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2013.03</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">中证协《证券公司金融衍生品柜台交易业务规范》及风险管理指引</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">中证协《证券公司金融衍生品柜台交易业务规范》及风险管理指引</div>
         </div>
         <div style="display:flex;align-items:center;gap:1vw;padding:.6vh 0">
           <span class="t-cat" style="font-size:16px">⚠️ 收紧期 2017–2018</span>
@@ -1132,12 +1132,12 @@
         <div class="tl-node" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2017.09</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">证监会《关于进一步加强期货公司风险管理子公司场外衍生品业务监管的通知》</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">证监会《关于进一步加强期货公司风险管理子公司场外衍生品业务监管的通知》</div>
         </div>
         <div class="tl-node" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2018.05</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">中证协《关于进一步加强证券公司场外期权业务自律管理的通知》（中证发〔2018〕119号）</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">中证协《关于进一步加强证券公司场外期权业务自律管理的通知》（中证发〔2018〕119号）</div>
         </div>
         <div style="display:flex;align-items:center;gap:1vw;padding:.6vh 0">
           <span class="t-cat" style="font-size:16px">⚖️ 法治期 2020–2026</span>
@@ -1146,12 +1146,12 @@
         <div class="tl-node accent" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2020.09</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">中证协《证券公司场外期权业务管理办法》</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">中证协《证券公司场外期权业务管理办法》</div>
         </div>
         <div class="tl-node accent" style="padding:1.4vh 0">
           <div class="dot"></div>
           <div class="yr">2022.08</div>
-          <div class="desc" style="grid-column:3/5;font-size:max(18px,.85vw)">全国人大常委会《中华人民共和国期货和衍生品法》</div>
+          <div class="desc" style="grid-column:3/5;font-size:clamp(18px,0.85vw,26px)">全国人大常委会《中华人民共和国期货和衍生品法》</div>
         </div>
         <div class="tl-node accent" style="padding:1.4vh 0">
           <div class="dot"></div>
@@ -1179,19 +1179,19 @@
         <div>
           <div class="t-cat accent" style="margin-bottom:1.2vh">🏛️ 大陆一级交易商</div>
           <div style="display:flex;flex-wrap:wrap;gap:.6vh .8vw">
-            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中信证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中金公司</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">国泰君安</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">华泰证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">招商证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中信建投</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">广发证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">申万宏源</span>
+            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中信证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中金公司</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">国泰君安</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">华泰证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">招商证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中信建投</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">广发证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">申万宏源</span>
           </div>
         </div>
         <div>
           <div class="t-cat accent" style="margin-bottom:1.2vh">🇭🇰 香港中资券商</div>
           <div style="display:flex;flex-wrap:wrap;gap:.6vh .8vw">
-            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中信里昂</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中金香港</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">国泰君安国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">华泰国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">海通国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">中银国际</span>
+            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中信里昂</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中金香港</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">国泰君安国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">华泰国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">海通国际</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">中银国际</span>
           </div>
         </div>
         <div>
           <div class="t-cat accent" style="margin-bottom:1.2vh">🌍 香港外资投行</div>
           <div style="display:flex;flex-wrap:wrap;gap:.6vh .8vw">
-            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">高盛（亚洲）</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">摩根士丹利</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">摩根大通</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">花旗环球</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">瑞银证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:max(19px,1.18vw);font-weight:500">汇丰证券</span>
+            <span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">高盛（亚洲）</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">摩根士丹利</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">摩根大通</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">花旗环球</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">瑞银证券</span><span style="padding:1vh 1.2vw;background:var(--grey-1);font-size:clamp(19px,1.18vw,28px);font-weight:500">汇丰证券</span>
           </div>
         </div>
       </div>
@@ -1275,7 +1275,7 @@
         <div class="col" data-anim="left">
           <div class="col-tag"><span style="font-weight:600;color:var(--accent);border:1px solid var(--accent);padding:.2em .6em">01</span> 行权价</div>
           <div class="col-ttl" style="font-size:min(3.5vw,5.8vh)">行权价越低<br/>期权越<span style="color:var(--accent)">贵</span></div>
-          <div class="col-desc" style="font-size:max(21px,1.36vw)">行权价越低 → 内在价值越大</div>
+          <div class="col-desc" style="font-size:clamp(21px,1.36vw,28px)">行权价越低 → 内在价值越大</div>
           <ul class="col-list">
             <li>8元 80Call 比 10.5元 105Call 贵得多</li>
             <li>行权价决定期权的<span style="color:var(--accent);font-weight:600">内在价值</span></li>
@@ -1285,7 +1285,7 @@
         <div class="col" data-anim="right">
           <div class="col-tag"><span style="font-weight:600;border:1px solid var(--ink);padding:.2em .6em">02</span> 剩余期限</div>
           <div class="col-ttl" style="font-size:min(3.5vw,5.8vh)">期限越长<br/>期权越<span style="color:var(--accent)">贵</span></div>
-          <div class="col-desc" style="font-size:max(21px,1.36vw)">时间越长 → 时间价值越大</div>
+          <div class="col-desc" style="font-size:clamp(21px,1.36vw,28px)">时间越长 → 时间价值越大</div>
           <ul class="col-list">
             <li>12个月期权比1个月贵得多</li>
             <li>期限决定期权的<span style="color:var(--accent);font-weight:600">时间价值</span></li>
@@ -1293,7 +1293,7 @@
         </div>
       </div>
       <div style="padding:2vh 2.4vw;background:var(--accent);color:var(--accent-on);text-align:center">
-        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(22px,1.77vw)">💡 期权价格 = <span style="font-weight:600">内在价值</span> + <span style="font-weight:600">时间价值</span></span>
+        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(22px,1.77vw,36px)">💡 期权价格 = <span style="font-weight:600">内在价值</span> + <span style="font-weight:600">时间价值</span></span>
         <span class="t-helper" style="display:block;margin-top:.6vh;color:rgba(255,255,255,.7)">行权价决定内在价值 · 期限决定时间价值</span>
       </div>
     </div>
@@ -1320,7 +1320,7 @@
         <div class="row-lbl">103Call · 10.3元</div><div class="row-track"><div class="row-fill grey" style="width:14.9%"></div></div><div class="row-val">3.07% <span class="unit">虚值</span></div>
         <div class="row-lbl">105Call · 10.5元</div><div class="row-track"><div class="row-fill grey" style="width:12.5%"></div></div><div class="row-val">2.57% <span class="unit">深度虚值</span></div>
       </div>
-      <div style="padding:1.8vh 2.4vw;background:var(--grey-1);font-family:var(--sans),var(--sans-zh);font-size:max(20px,1.24vw);color:var(--text-secondary)">
+      <div style="padding:1.8vh 2.4vw;background:var(--grey-1);font-family:var(--sans),var(--sans-zh);font-size:clamp(20px,1.24vw,28px);color:var(--text-secondary)">
         📌 行权价<span style="color:var(--accent);font-weight:700">越低</span> → 越接近实值 → 期权越贵 &nbsp;|&nbsp; 行权价<span style="font-weight:700">越高</span> → 越接近虚值 → 期权越便宜 &nbsp;|&nbsp; 80Call ≈ 105Call 的 <span style="color:var(--accent);font-weight:700">8倍</span>
       </div>
     </div>
@@ -1338,7 +1338,7 @@
       <div data-anim="line" style="display:flex;flex-direction:column;gap:.6vh">
         <div class="t-meta" style="color:var(--accent)">TIME TO EXPIRY · 平安银行 000001.SZ</div>
         <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(6.1vw,10.3vh);line-height:1.05;letter-spacing:-.025em">期限对期权价格的影响</h2>
-        <p class="lead" style="font-weight:300;font-size:max(17px,1.1vw)">100Call（平值看涨），不同到期期限权利金对比</p>
+        <p class="lead" style="font-weight:300;font-size:clamp(17px,1.1vw,24px)">100Call（平值看涨），不同到期期限权利金对比</p>
       </div>
       <!-- 5 列柱状图，按权利金比例分配高度 -->
       <div data-anim="up" style="display:grid;grid-template-columns:repeat(5,1fr);gap:1.6vw;flex:1;align-items:end;margin-top:1vh">
@@ -1346,7 +1346,7 @@
         <div style="display:flex;flex-direction:column;align-items:center;gap:.8vh;height:100%;justify-content:flex-end">
           <div style="width:100%;background:var(--grey-1);border:1px solid var(--grey-2);padding:1.4vh .8vw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:34%">
             <div style="font-family:var(--sans);font-weight:250;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.025em;font-feature-settings:'tnum'">4.01<span style="font-size:.5em;opacity:.5">%</span></div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,.85vw);opacity:.65;margin-top:.4vh">4.01 万</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,0.85vw,24px);opacity:.65;margin-top:.4vh">4.01 万</div>
           </div>
           <div style="font-family:var(--mono);font-size:15px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-helper)">2 周</div>
         </div>
@@ -1354,7 +1354,7 @@
         <div style="display:flex;flex-direction:column;align-items:center;gap:.8vh;height:100%;justify-content:flex-end">
           <div style="width:100%;background:var(--grey-1);border:1px solid var(--grey-2);padding:1.4vh .8vw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:42%">
             <div style="font-family:var(--sans);font-weight:250;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.025em;font-feature-settings:'tnum'">4.97<span style="font-size:.5em;opacity:.5">%</span></div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,.85vw);opacity:.65;margin-top:.4vh">4.97 万</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,0.85vw,24px);opacity:.65;margin-top:.4vh">4.97 万</div>
           </div>
           <div style="font-family:var(--mono);font-size:15px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-helper)">1 个月</div>
         </div>
@@ -1362,7 +1362,7 @@
         <div style="display:flex;flex-direction:column;align-items:center;gap:.8vh;height:100%;justify-content:flex-end">
           <div style="width:100%;background:var(--grey-1);border:1px solid var(--grey-2);padding:1.4vh .8vw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:59%">
             <div style="font-family:var(--sans);font-weight:250;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.025em;font-feature-settings:'tnum'">6.99<span style="font-size:.5em;opacity:.5">%</span></div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,.85vw);opacity:.65;margin-top:.4vh">6.99 万</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,0.85vw,24px);opacity:.65;margin-top:.4vh">6.99 万</div>
           </div>
           <div style="font-family:var(--mono);font-size:15px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-helper)">2 个月</div>
         </div>
@@ -1370,7 +1370,7 @@
         <div style="display:flex;flex-direction:column;align-items:center;gap:.8vh;height:100%;justify-content:flex-end">
           <div style="width:100%;background:var(--grey-1);border:1px solid var(--grey-2);padding:1.4vh .8vw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:69%">
             <div style="font-family:var(--sans);font-weight:250;font-size:min(3.2vw,5.6vh);line-height:1;letter-spacing:-.025em;font-feature-settings:'tnum'">8.13<span style="font-size:.5em;opacity:.5">%</span></div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,.85vw);opacity:.65;margin-top:.4vh">8.13 万</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,0.85vw,24px);opacity:.65;margin-top:.4vh">8.13 万</div>
           </div>
           <div style="font-family:var(--mono);font-size:15px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-helper)">3 个月</div>
         </div>
@@ -1378,7 +1378,7 @@
         <div style="display:flex;flex-direction:column;align-items:center;gap:.8vh;height:100%;justify-content:flex-end">
           <div style="width:100%;background:var(--accent);color:var(--accent-on);padding:1.8vh .8vw;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%">
             <div style="font-family:var(--sans);font-weight:300;font-size:min(3.8vw,6.6vh);line-height:1;letter-spacing:-.025em;font-feature-settings:'tnum'">11.86<span style="font-size:.45em;opacity:.65">%</span></div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,.9vw);opacity:.8;margin-top:.6vh">11.86 万</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.9vw,24px);opacity:.8;margin-top:.6vh">11.86 万</div>
           </div>
           <div style="font-family:var(--mono);font-size:15px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)">6 个月</div>
         </div>
@@ -1388,15 +1388,15 @@
         <div style="flex:1;padding:2vh 2.2vw;background:var(--grey-1);display:flex;align-items:center;gap:1.6vw">
           <span style="font-family:var(--sans);font-weight:200;font-size:min(4vw,7vh);line-height:1;color:var(--accent);flex-shrink:0">12×</span>
           <div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(17px,1.3vw);line-height:1.3">期限 12 倍增长</div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,1vw);color:var(--text-secondary);margin-top:.3vh">2 周 → 6 个月</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(17px,1.3vw,26px);line-height:1.3">期限 12 倍增长</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,1.0vw,24px);color:var(--text-secondary);margin-top:.3vh">2 周 → 6 个月</div>
           </div>
         </div>
         <div style="flex:1;padding:2vh 2.2vw;background:var(--accent);color:var(--accent-on);display:flex;align-items:center;gap:1.6vw">
           <span style="font-family:var(--sans);font-weight:200;font-size:min(4vw,7vh);line-height:1;flex-shrink:0">2.96×</span>
           <div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:max(17px,1.3vw);line-height:1.3">权利金仅增 2.96 倍</div>
-            <div style="font-family:var(--sans),var(--sans-zh);font-size:max(15px,1vw);opacity:.8;margin-top:.3vh">非等比增长，后期增速减缓</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-weight:500;font-size:clamp(17px,1.3vw,26px);line-height:1.3">权利金仅增 2.96 倍</div>
+            <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(15px,1.0vw,24px);opacity:.8;margin-top:.3vh">非等比增长，后期增速减缓</div>
           </div>
         </div>
       </div>
@@ -1444,7 +1444,7 @@
       </div>
       <div class="ink-banner-full" data-anim="up">
         <span style="font-family:var(--sans);font-weight:200;font-size:min(4.2vw,6.9vh)">💎</span>
-        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:max(22px,1.65vw)">行权价选<span style="font-weight:600">预期</span>，期限选<span style="font-weight:600">耐心</span>，组合搭配才是关键</span>
+        <span style="font-family:var(--sans),var(--sans-zh);font-weight:300;font-size:clamp(22px,1.65vw,34px)">行权价选<span style="font-weight:600">预期</span>，期限选<span style="font-weight:600">耐心</span>，组合搭配才是关键</span>
         <span class="t-meta" style="margin-left:auto;color:rgba(255,255,255,.5)">— 期权定价与实战分析 · 完</span>
       </div>
     </div>
@@ -1464,7 +1464,7 @@
         <div data-anim="manifesto" style="display:flex;flex-direction:column;gap:2vh;position:relative;z-index:1">
           <div class="t-meta" style="color:rgba(255,255,255,.78);letter-spacing:.22em;margin-bottom:1.6vh">TAKEAWAY</div>
           <h2 style="font-family:var(--sans),var(--sans-zh);font-size:min(9.4vw,16.1vh);line-height:.94;letter-spacing:-.025em;font-weight:200;color:#fff">有限亏损<br/><span style="font-style:italic;font-weight:300">无限可能</span></h2>
-          <div style="font-family:var(--sans),var(--sans-zh);font-size:max(18px,1.18vw);line-height:1.6;color:rgba(255,255,255,.82);font-weight:300;max-width:36ch;margin-top:1.4vh">期权是一把强制止损的利剑，用权利金锁定最大亏损，用杠杆撬动无限收益.</div>
+          <div style="font-family:var(--sans),var(--sans-zh);font-size:clamp(18px,1.18vw,26px);line-height:1.6;color:rgba(255,255,255,.82);font-weight:300;max-width:36ch;margin-top:1.4vh">期权是一把强制止损的利剑，用权利金锁定最大亏损，用杠杆撬动无限收益.</div>
         </div>
         <div data-anim="signature" style="display:flex;justify-content:space-between;align-items:end;border-top:1px solid rgba(255,255,255,.22);padding-top:2vh;position:relative;z-index:1">
           <div class="t-meta" style="color:rgba(255,255,255,.62)">期权交易系统课程</div>
@@ -1477,22 +1477,22 @@
           <div style="display:grid;grid-template-columns:auto 1fr;gap:2vw;align-items:start;padding:2.6vh 0;border-top:1px solid var(--border-subtle)">
             <div style="font-family:var(--sans);font-weight:200;font-size:min(5.2vw,9.0vh);line-height:.9;color:var(--text-primary)">01</div>
             <div>
-              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(22px,2.12vw);line-height:1.2;letter-spacing:-.015em;color:var(--text-primary);margin-bottom:1vh">期权 = 权利而非义务</h3>
-              <p style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,.94vw);line-height:1.6;color:var(--text-secondary);font-weight:400">买方支付权利金后拥有决定权，亏损锁定，上涨空间不受限.</p>
+              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:clamp(22px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em;color:var(--text-primary);margin-bottom:1vh">期权 = 权利而非义务</h3>
+              <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.94vw,24px);line-height:1.6;color:var(--text-secondary);font-weight:400">买方支付权利金后拥有决定权，亏损锁定，上涨空间不受限.</p>
             </div>
           </div>
           <div style="display:grid;grid-template-columns:auto 1fr;gap:2vw;align-items:start;padding:2.6vh 0;border-top:1px solid var(--border-subtle)">
             <div style="font-family:var(--sans);font-weight:200;font-size:min(5.2vw,9.0vh);line-height:.9;color:var(--text-primary)">02</div>
             <div>
-              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(22px,2.12vw);line-height:1.2;letter-spacing:-.015em;color:var(--text-primary);margin-bottom:1vh">时间 + 分散 = 风控双翼</h3>
-              <p style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,.94vw);line-height:1.6;color:var(--text-secondary);font-weight:400">选择更长期限、分散多只标的，有效提升胜率.</p>
+              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:clamp(22px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em;color:var(--text-primary);margin-bottom:1vh">时间 + 分散 = 风控双翼</h3>
+              <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.94vw,24px);line-height:1.6;color:var(--text-secondary);font-weight:400">选择更长期限、分散多只标的，有效提升胜率.</p>
             </div>
           </div>
           <div style="display:grid;grid-template-columns:auto 1fr;gap:2vw;align-items:start;padding:2.6vh 0;border-top:1px solid var(--border-subtle);border-bottom:2px solid var(--accent)">
             <div style="font-family:var(--sans);font-weight:200;font-size:min(5.2vw,9.0vh);line-height:.9;color:var(--accent)">03</div>
             <div>
-              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:max(22px,2.12vw);line-height:1.2;letter-spacing:-.015em;color:var(--accent);margin-bottom:1vh">定价 = 内在价值 + 时间价值</h3>
-              <p style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,.94vw);line-height:1.6;color:var(--text-secondary);font-weight:400">行权价选预期，期限选耐心，组合搭配才是关键.</p>
+              <h3 style="font-family:var(--sans),var(--sans-zh);font-weight:400;font-size:clamp(22px,2.12vw,44px);line-height:1.2;letter-spacing:-.015em;color:var(--accent);margin-bottom:1vh">定价 = 内在价值 + 时间价值</h3>
+              <p style="font-family:var(--sans),var(--sans-zh);font-size:clamp(16px,0.94vw,24px);line-height:1.6;color:var(--text-secondary);font-weight:400">行权价选预期，期限选耐心，组合搭配才是关键.</p>
             </div>
           </div>
         </div>
